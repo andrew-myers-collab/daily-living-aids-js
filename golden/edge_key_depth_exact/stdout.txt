@@ -1,0 +1,4 @@
+OK
+  aid: key_turner
+  expected size: 41.0 x 60.0 x 16.0 mm
+  slot: 25.5 x 2.9 x 30.0 mm

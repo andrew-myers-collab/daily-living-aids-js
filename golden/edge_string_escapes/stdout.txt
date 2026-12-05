@@ -1,0 +1,1 @@
+AID003: pen_diameter must be a number, got 'a\nb\\c"dé'

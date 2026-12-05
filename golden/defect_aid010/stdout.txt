@@ -1,0 +1,1 @@
+AID010: slot walls are under 3 mm (handle_thickness minus slot thickness is 5.00 mm, needs 6)

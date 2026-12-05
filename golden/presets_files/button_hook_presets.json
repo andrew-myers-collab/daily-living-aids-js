@@ -1,0 +1,19 @@
+{
+  "fileFormatVersion": "1",
+  "parameterSets": {
+    "HOOK-M": {
+      "handle_diameter": "25",
+      "handle_length": "100",
+      "loop_width": "12",
+      "loop_length": "35",
+      "loop_thickness": "3"
+    },
+    "HOOK-L": {
+      "handle_diameter": "35",
+      "handle_length": "130",
+      "loop_width": "12",
+      "loop_length": "35",
+      "loop_thickness": "3"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+PEN-M
+Aid:           pen_grip
+Key sizes:
+  pen_diameter:       9 mm
+  grip_diameter:      24 mm
+  grip_length:        40 mm
+  finger_dimples:     3
+  split:              true
+  fit_allowance:      0.2 mm
+Expected size: 22.4 x 21.0 x 40.0 mm
+Mass (PLA):    not known until the part is rendered (python aids.py render)
+Print notes:
+  - Print upright with the axis vertical. This needs no supports.
+  - Suggested start: 0.15 mm layers, 3 perimeters, 20 percent infill. Adjust for your printer.
+  - Test the pen in the bore. Change fit_allowance by 0.1 mm steps if it is loose or tight.
+Not a medical device. Check the aid with the user before regular use. Stop use if a part cracks or the key, pen, or lid slips.

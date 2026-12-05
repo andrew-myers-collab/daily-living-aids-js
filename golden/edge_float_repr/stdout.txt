@@ -1,0 +1,4 @@
+AID004: handle_length 1e-05 is out of range 60..140
+AID004: loop_width 1.2345678901234567e+19 is out of range 8..20
+AID004: loop_length 1.5e+20 is out of range 20..50
+AID004: loop_thickness -0.0 is out of range 2.5..5.0

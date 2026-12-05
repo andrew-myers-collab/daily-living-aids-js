@@ -1,0 +1,10 @@
+{
+  "aid": "jar_opener",
+  "lid_min": 45,
+  "lid_max": 53,
+  "step_count": 2,
+  "step_height": 8,
+  "rib_count": 12,
+  "handle_length": 100,
+  "wall": 4
+}

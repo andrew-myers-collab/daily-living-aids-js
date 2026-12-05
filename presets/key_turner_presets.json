@@ -1,0 +1,23 @@
+{
+  "fileFormatVersion": "1",
+  "parameterSets": {
+    "KEY-M": {
+      "key_bow_width": "25",
+      "key_bow_thickness": "2.4",
+      "key_bow_depth": "18",
+      "slot_clearance": "0.25",
+      "handle_length": "80",
+      "handle_thickness": "16",
+      "screw_hole": "true"
+    },
+    "KEY-L": {
+      "key_bow_width": "33",
+      "key_bow_thickness": "3.5",
+      "key_bow_depth": "18",
+      "slot_clearance": "0.25",
+      "handle_length": "110",
+      "handle_thickness": "16",
+      "screw_hole": "true"
+    }
+  }
+}

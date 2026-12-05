@@ -1,0 +1,10 @@
+Daily living aids. Not a medical device. Check every aid with the user before regular use.
+Wrote 4 preset files (8 synthetic presets, all valid)
+  KEY-M: 41.0 x 80.0 x 16.0 mm, slot 25.5 x 2.9 x 18.0 mm
+  KEY-L: 49.0 x 110.0 x 16.0 mm, slot 33.5 x 4.0 x 18.0 mm
+  HOOK-M: 25.0 x 135.0 x 25.0 mm, loop opening 6.0 mm wide
+  HOOK-L: 35.0 x 165.0 x 35.0 mm, loop opening 6.0 mm wide
+  JAR-M: 198.0 x 98.0 x 36.0 mm, steps 90.0 / 75.0 / 60.0 / 45.0 mm
+  JAR-NOHANDLE: 98.0 x 98.0 x 36.0 mm, steps 90.0 / 75.0 / 60.0 / 45.0 mm
+  PEN-M: 22.4 x 21.0 x 40.0 mm, bore 9.2 mm
+  PEN-THICK: 29.9 x 28.0 x 40.0 mm, bore 12.2 mm

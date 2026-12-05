@@ -1,0 +1,1 @@
+AID018: a handle shorter than 40 mm gives no lever; use 0 or 40 or more

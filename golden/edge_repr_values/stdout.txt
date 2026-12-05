@@ -1,0 +1,5 @@
+AID003: handle_diameter must be a number, got "it's"
+AID003: handle_length must be a number, got None
+AID003: loop_width must be a number, got [1, 2.5, 'x']
+AID003: loop_length must be a number, got {'a': 1, 'b': [True]}
+AID003: loop_thickness must be a number, got inf

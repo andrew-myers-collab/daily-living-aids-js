@@ -1,0 +1,7 @@
+AID002: missing key 'lid_min'
+AID002: missing key 'lid_max'
+AID002: missing key 'step_count'
+AID002: missing key 'step_height'
+AID002: missing key 'rib_count'
+AID002: missing key 'handle_length'
+AID002: missing key 'wall'

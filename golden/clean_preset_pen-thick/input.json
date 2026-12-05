@@ -1,0 +1,9 @@
+{
+  "aid": "pen_grip",
+  "pen_diameter": 12,
+  "grip_diameter": 32,
+  "grip_length": 40,
+  "finger_dimples": 3,
+  "split": false,
+  "fit_allowance": 0.2
+}

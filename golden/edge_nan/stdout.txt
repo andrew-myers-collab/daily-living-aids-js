@@ -1,0 +1,3 @@
+AID003: pen_diameter must be a number, got nan
+AID003: grip_diameter must be a number, got inf
+AID003: grip_length must be a number, got -inf

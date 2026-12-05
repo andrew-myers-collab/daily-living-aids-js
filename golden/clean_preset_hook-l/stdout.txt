@@ -1,0 +1,4 @@
+OK
+  aid: button_hook
+  expected size: 35.0 x 165.0 x 35.0 mm
+  loop opening: 6.0 mm

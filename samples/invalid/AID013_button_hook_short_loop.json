@@ -1,0 +1,8 @@
+{
+  "aid": "button_hook",
+  "handle_diameter": 25,
+  "handle_length": 100,
+  "loop_width": 12,
+  "loop_length": 20,
+  "loop_thickness": 3.0
+}

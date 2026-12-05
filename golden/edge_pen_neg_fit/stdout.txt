@@ -1,0 +1,4 @@
+OK
+  aid: pen_grip
+  expected size: 22.4 x 21.0 x 40.0 mm
+  bore: 8.7 mm, flat-side wall estimate: 5.74 mm

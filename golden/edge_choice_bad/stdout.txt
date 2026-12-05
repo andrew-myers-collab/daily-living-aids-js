@@ -1,0 +1,1 @@
+AID005: finger_dimples must be one of [0, 3], got 2

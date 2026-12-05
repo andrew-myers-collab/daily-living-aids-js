@@ -1,0 +1,17 @@
+JAR-NOHANDLE
+Aid:           jar_opener
+Key sizes:
+  lid_min:            45 mm
+  lid_max:            90 mm
+  step_count:         4
+  step_height:        8 mm
+  rib_count:          12
+  handle_length:      0 mm
+  wall:               4 mm
+Expected size: 98.0 x 98.0 x 36.0 mm
+Mass (PLA):    not known until the part is rendered (python aids.py render)
+Print notes:
+  - Print with the floor on the bed and the pocket facing up. This needs no supports.
+  - Suggested start: 0.2 mm layers, 4 perimeters, 30 percent infill. Adjust for your printer.
+  - A lid fits a step when its diameter is 3 mm under the step diameter, up to the step diameter.
+Not a medical device. Check the aid with the user before regular use. Stop use if a part cracks or the key, pen, or lid slips.

@@ -1,0 +1,10 @@
+{
+  "aid": "key_turner",
+  "key_bow_width": 33,
+  "key_bow_thickness": 3.5,
+  "key_bow_depth": 18,
+  "slot_clearance": 0.25,
+  "handle_length": 110,
+  "handle_thickness": 16,
+  "screw_hole": true
+}

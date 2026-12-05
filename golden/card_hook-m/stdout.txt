@@ -1,0 +1,15 @@
+HOOK-M
+Aid:           button_hook
+Key sizes:
+  handle_diameter:    25 mm
+  handle_length:      100 mm
+  loop_width:         12 mm
+  loop_length:        35 mm
+  loop_thickness:     3 mm
+Expected size: 25.0 x 135.0 x 25.0 mm
+Mass (PLA):    not known until the part is rendered (python aids.py render)
+Print notes:
+  - Lay the handle on its side and add support under the loop, or print with a brim.
+  - Suggested start: 0.2 mm layers, 4 perimeters, 30 percent infill. Adjust for your printer.
+  - Check the loop for burrs and sand them off before use.
+Not a medical device. Check the aid with the user before regular use. Stop use if a part cracks or the key, pen, or lid slips.

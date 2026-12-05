@@ -1,0 +1,1 @@
+AID017: split with pen_diameter under 7 mm cuts too much of a thin bore

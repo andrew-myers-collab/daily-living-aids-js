@@ -1,0 +1,2 @@
+AID014: lid_max must be more than lid_min + 10
+AID015: step drop is 3.33 mm, under 6 mm (steps too small to tell apart)

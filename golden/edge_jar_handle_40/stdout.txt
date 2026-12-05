@@ -1,0 +1,4 @@
+OK
+  aid: jar_opener
+  expected size: 138.0 x 98.0 x 36.0 mm
+  step diameters: 90.0, 75.0, 60.0, 45.0 mm

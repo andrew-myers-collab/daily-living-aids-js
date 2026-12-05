@@ -1,0 +1,8 @@
+AID001: unknown key 'bogus' for key_turner
+AID003: key_bow_width must be a number, got 'wide'
+AID003: key_bow_thickness must be a number, got True
+AID004: key_bow_depth 99 is out of range 10..30
+AID004: slot_clearance 0.05 is out of range 0.1..0.5
+AID002: missing key 'handle_length'
+AID002: missing key 'handle_thickness'
+AID005: screw_hole must be true or false, got 1

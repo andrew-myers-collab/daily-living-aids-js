@@ -1,0 +1,1 @@
+AID012: loop opening is 3 mm, under 4 mm (too small for a button thread)
