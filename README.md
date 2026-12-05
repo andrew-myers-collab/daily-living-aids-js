@@ -1,5 +1,7 @@
 # daily-living-aids-js
 
+[![ci](https://github.com/andrew-myers-collab/daily-living-aids-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/daily-living-aids-js/actions/workflows/ci.yml)
+
 > **These aids are not medical devices. Test each print with the user. Stop use if a part cracks or the key, pen, or lid slips.**
 
 Small aids such as a key turner, a button hook, a jar opener, and a pen grip help people with limited hand
